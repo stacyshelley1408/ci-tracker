@@ -37067,5 +37067,41 @@
     "haiku_category": "monitor_health",
     "haiku_score": 1,
     "haiku_summary": "The signal reflects a minor update to a privacy statement, which constitutes boilerplate administrative text rather than a competitive move involving OpenPages, GRC, or AI technologies."
+  },
+  {
+    "event_id": "2fb1eb0f-b788-46b6-8cea-f95b730e216d",
+    "timestamp": "2026-11-29T22:02:20.205351+00:00",
+    "run_id": "46315232594",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 42% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 38% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "0589fa8ef7561019b7795c24778595cd",
+    "current_hash": "2344b43f92ba73827f638bc38747a16c",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The change consists solely of a minor numerical update to a loading indicator or progress estimate, which holds no substantive impact on product positioning or market strategy."
+  },
+  {
+    "event_id": "063c8cf1-5f4d-4ec5-a85d-973bdd4f7dc9",
+    "timestamp": "2026-11-29T22:02:21.288036+00:00",
+    "run_id": "46315232594",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 40% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 48% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "999edb2e345c84739ad3a4a7ff1a6945",
+    "current_hash": "df9548f65f926c7ff61f7f70e8ff78cc",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 2,
+    "haiku_summary": "The website updated a percentage-based progress indicator on the modular solutions page, which represents a minor technical or formatting tweak rather than a substantive change to the company's GRC or AI messaging."
   }
 ]
