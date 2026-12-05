@@ -37567,5 +37567,41 @@
     "haiku_category": "competitive_positioning",
     "haiku_score": 5,
     "haiku_summary": "The company significantly expanded its Risk Cloud messaging by shifting from basic no-code claims to an AI-centric value proposition, highlighting \"Agentic tools,\" \"AI-powered control testing,\" and specific Gartner/Forrester Leader accolades to reinforce their dominance in the GRC market."
+  },
+  {
+    "event_id": "3bb4c2be-7cd1-4f71-b184-f81a10974e33",
+    "timestamp": "2026-12-05T22:10:24.163871+00:00",
+    "run_id": "47575102671",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 47% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 40% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "91ed5e39d1162a86f5a82d74cfa95315",
+    "current_hash": "1710651afa64e7de37b857293f4bd3cc",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 2,
+    "haiku_summary": "The website updated a percentage value in a loading/progress indicator text, which constitutes a minor technical UI change rather than a strategic shift in their GRC or AI messaging."
+  },
+  {
+    "event_id": "ba6b1a7d-bf1e-4214-9d2e-7537c95616d0",
+    "timestamp": "2026-12-05T22:10:31.665695+00:00",
+    "run_id": "47575102671",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 46% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 42% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "c148b797728e4b443e5e21b9cf93d076",
+    "current_hash": "a0630e6a3ed66404e107621482c51151",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The detected change consists only of a minor percentage shift in a loading bar status during a web crawl, representing no substantive change to the messaging or product positioning."
   }
 ]
