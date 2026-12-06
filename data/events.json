@@ -37603,5 +37603,41 @@
     "haiku_category": "monitor_health",
     "haiku_score": 1,
     "haiku_summary": "The detected change consists only of a minor percentage shift in a loading bar status during a web crawl, representing no substantive change to the messaging or product positioning."
+  },
+  {
+    "event_id": "5cb15cf4-d6e2-491a-92c3-8f48a22fc5b8",
+    "timestamp": "2026-12-06T22:16:12.884375+00:00",
+    "run_id": "47708778235",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 42% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 47% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "1710651afa64e7de37b857293f4bd3cc",
+    "current_hash": "c148b797728e4b443e5e21b9cf93d076",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The change represents a minor, likely automated fluctuation in UI progress indicators related to \"Modules,\" involving no substantive shifts in product messaging or positioning for the monitored keywords."
+  },
+  {
+    "event_id": "6a549139-7dac-49d5-8fa5-edc6a4e20fec",
+    "timestamp": "2026-12-06T22:16:20.640806+00:00",
+    "run_id": "47708778235",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 37% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 46% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "a0630e6a3ed66404e107621482c51151",
+    "current_hash": "6feaab7421707fd514918069f1ec56ba",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 1,
+    "haiku_summary": "The change consists solely of minor numerical fluctuations in interface loading indicators, which are technical artifacts rather than substantive shifts in product messaging or positioning."
   }
 ]
