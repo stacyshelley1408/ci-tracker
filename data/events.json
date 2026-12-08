@@ -37765,5 +37765,41 @@
     "haiku_category": "community",
     "haiku_score": 2,
     "haiku_summary": "The company has added an on-demand webinar portal to their site, which suggests a shift toward lead generation or educational content marketing but does not involve the company's core GRC or AI product roadmap."
+  },
+  {
+    "event_id": "c8621d35-d0e9-4d87-b34c-baea03f2442d",
+    "timestamp": "2026-12-08T04:11:00.552681+00:00",
+    "run_id": "47982854612",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 51% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 47% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "1710651afa64e7de37b857293f4bd3cc",
+    "current_hash": "aa4b9951e76da7f077f45a1ed0ccc28a",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 3,
+    "haiku_summary": ""
+  },
+  {
+    "event_id": "d6b26cfb-0d87-4022-b27a-faa451e48a07",
+    "timestamp": "2026-12-08T04:21:00.085020+00:00",
+    "run_id": "47982854612",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 47% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 39% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "40e3d532a316a05d00232eee14feecb1",
+    "current_hash": "1710651afa64e7de37b857293f4bd3cc",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 3,
+    "haiku_summary": ""
   }
 ]
