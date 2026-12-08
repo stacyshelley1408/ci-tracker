@@ -204,24 +204,24 @@
     "url": "https://www.logicgate.ai/resources/"
   },
   {
-    "title": "Reports",
-    "url": "/resources/reports/"
+    "title": "Live & Virtual Events",
+    "url": "https://www.logicgate.ai/events/"
+  },
+  {
+    "title": "On-Demand Webinars",
+    "url": "/resources/webinar/"
   },
   {
     "title": "Customer Proof",
     "url": "/resources/customer-stories/"
   },
   {
-    "title": "Webinars",
-    "url": "/resources/webinar/"
+    "title": "Reports",
+    "url": "/resources/reports/"
   },
   {
     "title": "Newsroom",
     "url": "https://www.logicgate.ai/news/"
-  },
-  {
-    "title": "Events",
-    "url": "https://www.logicgate.ai/events/"
   },
   {
     "title": "Risk Cloud Exchange",
@@ -302,6 +302,10 @@
   {
     "title": "Resources Library",
     "url": "https://www.logicgate.ai/resources/"
+  },
+  {
+    "title": "Webinars",
+    "url": "https://www.logicgate.ai/resources/webinar/"
   },
   {
     "title": "Customer Support",
