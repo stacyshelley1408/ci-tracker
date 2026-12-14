@@ -38263,5 +38263,41 @@
     "haiku_category": "messaging",
     "haiku_score": 2,
     "haiku_summary": "The website updated its percentage-based loading or progress indicators, which is a functional UI update rather than a substantive change to the messaging regarding their modular GRC solutions."
+  },
+  {
+    "event_id": "47124ddc-0fed-4010-9a11-15b47a88a519",
+    "timestamp": "2026-12-14T05:27:33.725494+00:00",
+    "run_id": "49219241478",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 52% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 44% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "70b32772e2c94f3d594d122c6dc83193",
+    "current_hash": "61d7b6f7e181d6d0d4a2ebb0c4fa8ca1",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 1,
+    "haiku_summary": "The website updated loading/status indicator text, which does not constitute a substantive change to product positioning or messaging regarding GRC or AI capabilities."
+  },
+  {
+    "event_id": "0d6222d9-783e-450d-b9e2-219920d90c02",
+    "timestamp": "2026-12-14T05:27:37.475648+00:00",
+    "run_id": "49219241478",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 44% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 42% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "a852fe5930cce074eb7f6fd7efda40c4",
+    "current_hash": "70b32772e2c94f3d594d122c6dc83193",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The detected change is a minor numerical adjustment in a loading progress indicator and does not represent a substantive shift in messaging or product positioning."
   }
 ]
