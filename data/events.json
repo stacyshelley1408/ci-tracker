@@ -38371,5 +38371,41 @@
     "haiku_category": "competitive_positioning",
     "haiku_score": 4,
     "haiku_summary": "LogicGate has pivoted its messaging to emphasize \"GRC Agents\" and its \"AI GRC platform,\" signaling a strategic move to position its Risk Cloud product as an autonomous, intelligence-driven solution for regulatory compliance like the EU Cyber Resilience Act."
+  },
+  {
+    "event_id": "d5828982-fbb5-4689-86fd-e785c6ffafae",
+    "timestamp": "2026-12-15T11:50:52.974917+00:00",
+    "run_id": "49532961055",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 55% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 48% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "b23ac9eb12612550c8d88527df62fbb5",
+    "current_hash": "c2663948ae66fa2af8005df4197ac017",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The change consists solely of minor numerical updates to progress indicators or metadata, indicating no substantive shift in product messaging or strategy."
+  },
+  {
+    "event_id": "8c64630e-4fde-46bd-8cbc-38cca0cb4939",
+    "timestamp": "2026-12-15T11:50:56.877300+00:00",
+    "run_id": "49532961055",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 53% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 54% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "390a4ef924f7f56b49d1c6e30f652d71",
+    "current_hash": "6862ac0ba4aeb98a2dd5036eea891235",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The detected change consists of insignificant fluctuations in UI element load-time indicators and contains no substantive updates to product messaging or strategic positioning."
   }
 ]
