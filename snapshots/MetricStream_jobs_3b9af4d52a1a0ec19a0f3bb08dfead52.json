@@ -24,6 +24,10 @@
     "url": "/products/operational-risk-management.htm"
   },
   {
+    "title": "Observations",
+    "url": "/products/observation-management.htm"
+  },
+  {
     "title": "Policy",
     "url": "/products/policy-and-document-management.htm"
   },
@@ -52,10 +56,6 @@
     "url": "/products/sox-compliance-management.htm"
   },
   {
-    "title": "Cyber GRC",
-    "url": "/products/cyber-grc.htm"
-  },
-  {
     "title": "IT & Cyber Risk",
     "url": "/products/it-and-cyber-risk-management.htm"
   },
@@ -74,10 +74,6 @@
   {
     "title": "Third Party Risk Management",
     "url": "/products/third-party-management.htm"
-  },
-  {
-    "title": "Operational Resilience",
-    "url": "/products/operational-resilience.htm"
   },
   {
     "title": "Business Continuity",
@@ -112,8 +108,16 @@
     "url": "/solutions/integrated-risk.htm"
   },
   {
+    "title": "Cyber GRC",
+    "url": "/solutions/cyber-grc.htm"
+  },
+  {
     "title": "Cybersecurity Risk Management",
     "url": "/solutions/cybersecurity.htm"
+  },
+  {
+    "title": "Operational Resilience",
+    "url": "/solutions/operational-resilience.htm"
   },
   {
     "title": "Corporate Compliance",
