@@ -39367,5 +39367,41 @@
     "haiku_category": "messaging",
     "haiku_score": 1,
     "haiku_summary": "The change only adjusted UI progress percentage metrics and estimated load times, containing no substantive updates to product messaging or claims regarding OpenPages, GRC, or AI capabilities."
+  },
+  {
+    "event_id": "689f10be-68f1-42bd-b7aa-9d4c63da02d5",
+    "timestamp": "2026-12-26T19:17:47.591008+00:00",
+    "run_id": "51995564230",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 48% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 53% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "6862ac0ba4aeb98a2dd5036eea891235",
+    "current_hash": "b23ac9eb12612550c8d88527df62fbb5",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 1,
+    "haiku_summary": "The detected change consists of insignificant fluctuations in loading progress percentages and time estimates, representing a technical UI artifact rather than a substantive change to product messaging or positioning."
+  },
+  {
+    "event_id": "1e440925-68a1-4bb1-834a-49ba6bf313f6",
+    "timestamp": "2026-12-26T19:17:48.307733+00:00",
+    "run_id": "51995564230",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 43% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 54% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "390a4ef924f7f56b49d1c6e30f652d71",
+    "current_hash": "1744962edcd4f71076e1d7e06914e705",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The change consists solely of minor adjustments to estimated load times or progress indicators within the UI, which is unrelated to the platform's GRC or AI messaging and represents no substantive competitive shift."
   }
 ]
