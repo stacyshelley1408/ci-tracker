@@ -40927,5 +40927,41 @@
     "haiku_category": "monitor_health",
     "haiku_score": 1,
     "haiku_summary": "The company updated its privacy statement, which is a routine administrative change and does not contain any of the tracked keywords or actionable competitive intelligence."
+  },
+  {
+    "event_id": "8499ed6d-7258-46d1-a87a-edc3ed97e891",
+    "timestamp": "2027-01-01T21:35:49.686601+00:00",
+    "run_id": "53202938145",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages",
+    "alert": "daily",
+    "raw_diff": "Added: 55% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 45% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "cf4afa230014ef148f94e10f71fa57cb",
+    "current_hash": "c2663948ae66fa2af8005df4197ac017",
+    "include_in_digest": true,
+    "haiku_category": "messaging",
+    "haiku_score": 2,
+    "haiku_summary": "The company updated the estimated time remaining for a loading process, but the core marketing claim regarding modular use cases and the unified environment remained unchanged."
+  },
+  {
+    "event_id": "9e41d87b-699d-4227-a667-25234d2f0676",
+    "timestamp": "2027-01-01T21:35:50.437658+00:00",
+    "run_id": "53202938145",
+    "alerted": false,
+    "in_digest": false,
+    "company": "IBM OpenPages",
+    "signal_type": "messaging_diff",
+    "source": "https://www.ibm.com/products/openpages-with-watson",
+    "alert": "daily",
+    "raw_diff": "Added: 47% Estimated time remaining: 3s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment\nRemoved: 49% Estimated time remaining: 2s USE CASES Modules Modular solutions built for virtually every use case, all running in one unified environment",
+    "previous_hash": "f8a77a7c3ea3b458a16955d84e6dd86a",
+    "current_hash": "1a76ca2ecc0f2d41b50f7f1dc37ce5a4",
+    "include_in_digest": true,
+    "haiku_category": "monitor_health",
+    "haiku_score": 1,
+    "haiku_summary": "The change consists solely of minor adjustments to estimated load times or percentages within the user interface, which constitutes technical noise rather than a substantive change to product messaging or strategy."
   }
 ]
